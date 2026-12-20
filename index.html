@@ -109,7 +109,7 @@
   .shot.one { left: 70px; top: 40px; transform: rotate(-6deg); }
   .shot.two { right: 70px; top: 0; transform: rotate(5deg); }
   .seal { position: absolute; left: 50%; top: 250px; width: 104px; height: 104px; margin-left: -52px; border-radius: 30px; display: grid; place-items: center; z-index: 2; }
-  .seal img { width: 112px; height: 112px; } /* the glyph image has a transparent margin: its mark is ~73% of the tile, as in the app icon */
+  .seal img { width: 100%; height: 100%; } /* seal.png = the app icon without its plate: same size and centring as the icon */
   .tag { position: absolute; z-index: 3; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; display: flex; gap: 8px; align-items: center; color: var(--ink); white-space: nowrap; }
   .tag svg { width: 16px; height: 16px; color: var(--accent); }
   .tag.t1 { left: 0; bottom: 96px; }
@@ -197,7 +197,7 @@
     .shots { height: 350px; }
     .shot { width: 170px; border-radius: 16px; }
     .seal { width: 80px; height: 80px; margin-left: -40px; top: 170px; border-radius: 24px; }
-    .seal img { width: 86px; height: 86px; }
+
     .grid, .keys { grid-template-columns: 1fr; }
     .tag { display: none; }
     footer { justify-content: center; text-align: center; }
@@ -267,7 +267,7 @@
     <div class="shots" aria-hidden="true">
       <div class="shot one"><img src="assets/shot_menu_en.jpg" data-src-en="assets/shot_menu_en.jpg" data-src-zh="assets/shot_menu_zh.jpg" alt=""></div>
       <div class="shot two"><img src="assets/shot_seek.jpg" alt=""></div>
-      <div class="seal glass"><img src="assets/glyph.png" alt=""></div>
+      <div class="seal glass"><img src="assets/seal.png" alt=""></div>
       <div class="tag t1 glass"><svg><use href="#i-menu"/></svg><span data-en="Right-click glass menu" data-zh="右键毛玻璃菜单">Right-click glass menu</span></div>
       <div class="tag t2 glass"><svg><use href="#i-preview"/></svg><span data-en="Hover to preview any moment" data-zh="悬停预览任意画面">Hover to preview any moment</span></div>
       <div class="tag t3 glass"><svg><use href="#i-moon"/></svg><span data-en="Light &amp; dark" data-zh="浅色 / 深色">Light &amp; dark</span></div>
